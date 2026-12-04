@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0d12" />
+    <link rel="icon" href="data:," />
+    <title>Living Reservoir</title>
+    <script type="module" crossorigin src="/ccj01-combat-preview/assets/strip-CFrp3Hc6.js"></script>
+    <link rel="modulepreload" crossorigin href="/ccj01-combat-preview/assets/SaveSystem-CUMmgRDz.js">
+    <link rel="modulepreload" crossorigin href="/ccj01-combat-preview/assets/three.module-DtV4TsgW.js">
+    <link rel="modulepreload" crossorigin href="/ccj01-combat-preview/assets/GLTFLoader-b2c4tbKt.js">
+    <link rel="modulepreload" crossorigin href="/ccj01-combat-preview/assets/KTX2Loader-Cy5245Dz.js">
+    <link rel="modulepreload" crossorigin href="/ccj01-combat-preview/assets/meshopt_decoder.module-BbCP70j-.js">
+    <link rel="stylesheet" crossorigin href="/ccj01-combat-preview/assets/strip-0LxtKTfc.css">
+  </head>
+  <body>
+    <canvas id="strip"></canvas>
+    <div class="hud">
+      <div><h1>The Reservoir</h1><small id="savestate">Westside</small></div>
+      <div class="grow"></div>
+      <button id="places" type="button">Places</button>
+      <button id="news" type="button" aria-label="News">News</button>
+      <button id="street" class="select-only" type="button">Street level</button>
+      <button id="overview" class="select-only" type="button">Overview</button>
+      <button id="mode" type="button">Dusk / Night</button>
+    </div>
+    <div id="pad" aria-label="Move"><div class="knob"></div></div>
+    <p class="hint walk-only">Stick to walk · push to the edge to run · walk up to a door</p>
+    <p class="hint select-only">Tap a marker to use a place · drag to look · pinch to zoom</p>
+    <div id="fps"></div>
+    <div id="progress">Loading the block…</div>
+  </body>
+</html>
